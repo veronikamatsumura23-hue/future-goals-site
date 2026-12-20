@@ -1,0 +1,274 @@
+/* Естетична палітра: теплий крем, лаванда, корал і слива */
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    color: #2b213a;
+    background: linear-gradient(135deg, #fff1eb 0%, #f3e8ff 50%, #e6f4ff 100%);
+    min-height: 100vh;
+}
+
+.page-box {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 28px;
+    background-color: #fffdfa;
+    border: 2px solid #f2c6d4;
+    border-radius: 20px;
+    box-shadow: 0 14px 36px rgba(91, 44, 111, 0.12);
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 32px;
+    letter-spacing: 0.3px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #6d2875;
+    font-size: 21px;
+}
+
+/* Вступний акцентний блок */
+#intro {
+    background: linear-gradient(120deg, #ffe3ec 0%, #fff0d6 100%);
+    border-left: 6px solid #ff6b8b !important;
+    border-top: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+    border-radius: 14px;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+/* Навігація */
+.nav-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 14px;
+    margin: 18px 0;
+    background: linear-gradient(90deg, #ff758f 0%, #9b5de5 100%);
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(155, 93, 229, 0.22);
+}
+
+.nav-bar a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.18);
+    padding: 6px 12px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-bar a:hover {
+    background-color: #ffffff;
+    color: #6d2875;
+    transform: translateY(-1px);
+}
+
+/* Картки розділів */
+.section-card {
+    margin: 18px 0;
+    padding: 18px 20px;
+    background-color: #ffffff;
+    border-left: 6px solid #9b5de5;
+    border-top: 1px solid #f4dffb;
+    border-right: 1px solid #f4dffb;
+    border-bottom: 1px solid #f4dffb;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(43, 33, 58, 0.05);
+}
+
+/* Нестандартні маркери списків */
+ul.custom-list {
+    list-style-type: square;
+    padding-left: 24px;
+}
+
+ol.custom-list {
+    list-style-type: upper-roman;
+    padding-left: 28px;
+}
+
+.custom-list li {
+    margin-bottom: 6px;
+}
+
+.custom-list a {
+    color: #c93b6b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.custom-list a:hover {
+    text-decoration: underline;
+}
+
+/* Таблиці */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px 12px;
+    border: 1px solid #ebd4f5;
+}
+
+th {
+    background: linear-gradient(90deg, #ffd6e0 0%, #e7d4ff 100%);
+    color: #4a1d5e;
+}
+
+tr:nth-child(even) td {
+    background-color: #fdf7ff;
+}
+
+/* Фотогалерея з накладанням шарів */
+.gallery-note {
+    font-style: italic;
+    color: #8a4b76;
+    margin-bottom: 10px;
+}
+
+.gallery-overlap {
+    position: relative;
+    height: 295px;
+    margin: 12px 0;
+    background: linear-gradient(135deg, #fff0f5 0%, #f3e8ff 100%);
+    border: 2px dashed #d991b5;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.gallery-overlap img {
+    position: absolute;
+    width: 270px;
+    border: 5px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(74, 29, 94, 0.18);
+}
+
+.photo-back {
+    top: 18px;
+    left: 24px;
+    z-index: 1;
+}
+
+.photo-mid {
+    top: 58px;
+    left: 195px;
+    z-index: 2;
+}
+
+.photo-front {
+    top: 32px;
+    left: 375px;
+    z-index: 3;
+}
+
+/* Багатоколонковий текст, що перебудовується */
+.columns-text {
+    column-width: 260px;
+    column-gap: 24px;
+    column-rule: 2px solid #f2c6d4;
+    text-align: justify;
+}
+
+/* ЛР 21: форми, кнопки, віджет і футер */
+.form-box fieldset {
+    border: 2px solid #e7b8d4;
+    border-radius: 14px;
+    padding: 16px;
+    background-color: #fffafd;
+}
+
+.form-box legend {
+    font-weight: bold;
+    color: #6d2875;
+    padding: 0 10px;
+}
+
+.form-row {
+    margin-bottom: 12px;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: #4a1d5e;
+}
+
+.inline-label {
+    display: inline-block !important;
+    font-weight: normal !important;
+    margin-right: 14px;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    max-width: 520px;
+    padding: 9px 11px;
+    border: 1.5px solid #ddb3d6;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-family: inherit;
+    background-color: #ffffff;
+}
+
+.form-actions {
+    margin-top: 14px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-actions input,
+.js-btn {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff6b8b 0%, #9b5de5 100%);
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(155, 93, 229, 0.25);
+}
+
+.form-actions input[type="reset"] {
+    background: #f3e8ff;
+    color: #5b2c6f;
+    border: 1px solid #d5b4f0;
+    box-shadow: none;
+}
+
+.form-result {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background-color: #fff0f6;
+    border-left: 5px solid #ff6b8b;
+    border-radius: 10px;
+    color: #5b2c6f;
+    font-weight: 500;
+}
+
+.site-footer {
+    margin-top: 24px;
+    padding: 16px 20px;
+    background: linear-gradient(90deg, #ffe3ec 0%, #efe3ff 100%);
+    border-radius: 14px;
+    font-size: 14px;
+    color: #4a1d5e;
+    text-align: center;
+}

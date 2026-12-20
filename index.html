@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Мої мрії та майбутнє</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            color: #5b2c6f;
+        }
+    </style>
+</head>
+<body id="top">
+<div class="page-box">
+
+    <h1>Чого я хочу досягти у майбутньому</h1>
+
+    <div class="section-card" id="intro">
+        <p>Привіт! Мене звати Вероніка, я студентка спеціальності «Міжнародна економіка». Свій сайт я присвятила тому, що надихає мене рухатися вперед — моїм мріям, планам на майбутнє та конкретним цілям. Тут я зібрала головні орієнтири, до яких прагну під час навчання та в житті.</p>
+    </div>
+
+    <div class="nav-bar">
+        <a href="#intro">Вступ</a>
+        <a href="#about">Про сайт</a>
+        <a href="#pages">Розділи сайту</a>
+        <a href="#gallery">Фотогалерея</a>
+        <a href="#roadmap">Орієнтири</a>
+        <a href="#widget">Віджет</a>
+        <a href="#footer">Автор</a>
+    </div>
+
+    <div class="section-card" id="about">
+        <h2>Про сайт</h2>
+        <div class="columns-text">
+            <p>У кожної людини є мрії та цілі, які допомагають рухатися вперед і не втрачати орієнтирів. Я також маю багато планів на майбутнє: хочу здобути якісну освіту, знайти справу до душі, впевнено володіти іноземними мовами та аналітичними інструментами.</p>
+            <p>Важливо не лише уявляти результат, а й розбивати великі задуми на щоденні кроки. Навчання, практика, подорожі та нові знайомства формують характер і відкривають можливості, про які раніше можна було лише мріяти.</p>
+            <p>Цей сайт-візитка об'єднує мої думки про майбутнє, список мрій та практичний план дій на найближчий період.</p>
+        </div>
+    </div>
+
+    <div class="section-card" id="pages">
+        <h2>Розділи сайту</h2>
+        <ul class="custom-list">
+            <li><a href="dreams.html">Мої мрії</a></li>
+            <li><a href="goals.html">Мої цілі та відгук про сайт</a></li>
+            <li><a href="#gallery">Фотогалерея</a></li>
+            <li><a href="#roadmap">Орієнтири</a></li>
+        </ul>
+    </div>
+
+    <div class="section-card" id="gallery">
+        <h2>Фотогалерея</h2>
+        <p class="gallery-note">just for mood</p>
+        <div class="gallery-overlap">
+            <img class="photo-back" src="images/thanh_nguyen_slq-tianjin-7193753_1920.jpg" alt="Панорама міста">
+            <img class="photo-mid" src="images/startupstockphotos-laptop-593327_1920.jpg" alt="Ноутбук і планування">
+            <img class="photo-front" src="images/firmbee-office-620817_1920.jpg" alt="Робочі нотатки">
+        </div>
+    </div>
+
+    <div class="section-card" id="roadmap">
+        <h2>Орієнтири</h2>
+        <table>
+            <tr>
+                <th colspan="2">План розділів сайту</th>
+            </tr>
+            <tr>
+                <th>Сторінка / розділ</th>
+                <th>Основна тема</th>
+            </tr>
+            <tr>
+                <td>index.html (#about, #gallery)</td>
+                <td>Вступ, опис сайту, галерея та віджет</td>
+            </tr>
+            <tr>
+                <td>dreams.html</td>
+                <td>Мої мрії та бажання</td>
+            </tr>
+            <tr>
+                <td>goals.html</td>
+                <td>Найближчі цілі, кроки та відгук про сайт</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section-card" id="widget">
+        <h2>Динамічний віджет</h2>
+        <p id="live-clock">Завантаження часу...</p>
+        <button type="button" class="js-btn" onclick="showMotivation()">Мотивація дня</button>
+        <p id="motivation-text" class="form-result" style="display:none;"></p>
+    </div>
+
+    <footer class="site-footer" id="footer">
+        <p>Кудріцька Вероніка Іванівна, група М-13, міжнародний факультет</p>
+        <p><a href="#top">Догори</a></p>
+    </footer>
+
+</div>
+
+<script>
+function updateClock() {
+    var now = new Date();
+    var el = document.getElementById("live-clock");
+    if (el) {
+        el.textContent = "Поточна дата та час: " + now.toLocaleString("uk-UA");
+    }
+}
+updateClock();
+setInterval(updateClock, 1000);
+
+function showMotivation() {
+    var phrases = [
+        "Маленькі щоденні кроки дають великий результат.",
+        "Дисципліна підтримує там, де закінчується натхнення.",
+        "Кожен проєкт робить тебе сильнішою."
+    ];
+    var box = document.getElementById("motivation-text");
+    var pick = phrases[Math.floor(Math.random() * phrases.length)];
+    box.style.display = "block";
+    box.textContent = pick;
+}
+</script>
+</body>
+</html>
